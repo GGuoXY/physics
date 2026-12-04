@@ -561,7 +561,7 @@ function readingSnapshot(item) {
 }
 
 async function askOnline(question) {
-  const endpoint = location.origin === "https://gguoxy.github.io"
+  const endpoint = location.origin === "https://gguoxy.github.io/physics/"
     ? "https://pendulum-lab.gxyyy.workers.dev/api/tutor"
     : "/api/tutor";
   const response = await fetch(endpoint, {
